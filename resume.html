@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aakifa Aimen - Software Developer | QA Engineer</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f4f4f4;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background-color: white;
+            padding: 40px;
+            box-shadow: 0 0 20px rgba(0,0,0,0.1);
+        }
+
+        header {
+            text-align: center;
+            padding-bottom: 20px;
+            border-bottom: 3px solid #2c3e50;
+            margin-bottom: 30px;
+        }
+
+        h1 {
+            color: #2c3e50;
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+
+        .subtitle {
+            color: #7f8c8d;
+            font-size: 1.2em;
+            margin-bottom: 15px;
+        }
+
+        .contact-info {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+            margin-top: 15px;
+        }
+
+        .contact-info a {
+            color: #3498db;
+            text-decoration: none;
+        }
+
+        .contact-info a:hover {
+            text-decoration: underline;
+        }
+
+        h2 {
+            color: #2c3e50;
+            font-size: 1.8em;
+            margin-top: 30px;
+            margin-bottom: 15px;
+            border-bottom: 2px solid #3498db;
+            padding-bottom: 5px;
+        }
+
+        h3 {
+            color: #34495e;
+            font-size: 1.3em;
+            margin-top: 20px;
+            margin-bottom: 10px;
+        }
+
+        .section {
+            margin-bottom: 30px;
+        }
+
+        .experience-item, .project-item, .education-item {
+            margin-bottom: 25px;
+        }
+
+        .job-header, .project-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            margin-bottom: 5px;
+            flex-wrap: wrap;
+        }
+
+        .job-title {
+            font-weight: bold;
+            color: #2c3e50;
+            font-size: 1.1em;
+        }
+
+        .company {
+            color: #3498db;
+            font-weight: 600;
+        }
+
+        .date {
+            color: #7f8c8d;
+            font-style: italic;
+        }
+
+        .location {
+            color: #7f8c8d;
+        }
+
+        ul {
+            margin-left: 20px;
+            margin-top: 10px;
+        }
+
+        li {
+            margin-bottom: 8px;
+        }
+
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 15px;
+            margin-top: 15px;
+        }
+
+        .skill-category {
+            background-color: #ecf0f1;
+            padding: 15px;
+            border-radius: 5px;
+        }
+
+        .skill-category h4 {
+            color: #2c3e50;
+            margin-bottom: 8px;
+        }
+
+        .skill-category p {
+            color: #555;
+            font-size: 0.95em;
+        }
+
+        .certifications {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 10px;
+            margin-top: 15px;
+        }
+
+        .cert-item {
+            background-color: #f8f9fa;
+            padding: 10px;
+            border-left: 3px solid #3498db;
+        }
+
+        .cert-item a {
+            color: #3498db;
+            text-decoration: none;
+            font-size: 0.9em;
+        }
+
+        .achievements {
+            display: grid;
+            gap: 10px;
+            margin-top: 15px;
+        }
+
+        .achievement-item {
+            background-color: #fff9e6;
+            padding: 10px;
+            border-left: 3px solid #f39c12;
+        }
+
+        .tech-stack {
+            background-color: #e8f4f8;
+            padding: 8px 12px;
+            margin-top: 10px;
+            border-radius: 5px;
+            font-size: 0.9em;
+        }
+
+        .links {
+            margin-top: 10px;
+        }
+
+        .links a {
+            color: #3498db;
+            text-decoration: none;
+            margin-right: 15px;
+        }
+
+        .links a:hover {
+            text-decoration: underline;
+        }
+
+        @media print {
+            body {
+                background-color: white;
+                padding: 0;
+            }
+            .container {
+                box-shadow: none;
+                padding: 20px;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                padding: 20px;
+            }
+            h1 {
+                font-size: 2em;
+            }
+            .contact-info {
+                flex-direction: column;
+                align-items: center;
+                gap: 10px;
+            }
+            .job-header {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>AAKIFA AIMEN</h1>
+            <div class="subtitle">Software Developer | QA Engineer | Test Automation Specialist</div>
+            <div class="contact-info">
+                <span>📧 <a href="mailto:aimenaakifa@gmail.com">aimenaakifa@gmail.com</a></span>
+                <span>📱 +91 73496 23092</span>
+                <span>📍 Bangalore, India</span>
+                <span>🔗 <a href="https://github.com/aimenaakifa-ux" target="_blank">GitHub</a></span>
+                <span>💼 <a href="https://linkedin.com/in/aakifa-aimen" target="_blank">LinkedIn</a></span>
+            </div>
+        </header>
+
+        <section class="section">
+            <h2>PROFESSIONAL SUMMARY</h2>
+            <p>Results-driven Software Developer and QA Engineer with hands-on experience in software development lifecycle (SDLC), quality assurance, and test automation. Proficient in Java, Python, test automation frameworks (Selenium, JUnit, TestNG), and modern development tools with proven ability to deliver high-quality, reliable software solutions. Strong foundation in unit testing, integration testing, API testing, test-driven development (TDD), and continuous integration. Demonstrated success in building robust applications, implementing automated test suites, identifying critical bugs, and ensuring code quality. Passionate about writing clean, testable code and following agile best practices.</p>
+        </section>
+
+        <section class="section">
+            <h2>TECHNICAL SKILLS</h2>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h4>Programming Languages</h4>
+                    <p>Java, Python, JavaScript, C++, Kotlin, SQL, HTML5, CSS3, Object-Oriented Programming, Data Structures & Algorithms</p>
+                </div>
+                <div class="skill-category">
+                    <h4>Testing & QA</h4>
+                    <p>Selenium WebDriver, JUnit, TestNG, PyTest, Postman, Test Automation Frameworks, Unit Testing, Integration Testing, API Testing, Regression Testing</p>
+                </div>
+                <div class="skill-category">
+                    <h4>Software Development</h4>
+                    <p>Java Spring Boot, Node.js, RESTful APIs, Microservices Architecture, MVC Pattern, Android Development, Design Patterns, SOLID Principles</p>
+                </div>
+                <div class="skill-category">
+                    <h4>Database Management</h4>
+                    <p>MySQL, SQLite, MongoDB, Database Design, Query Optimization, Data Modeling, SQL Queries, NoSQL, JDBC, ORM Frameworks</p>
+                </div>
+                <div class="skill-category">
+                    <h4>Development Tools</h4>
+                    <p>Git/GitHub, IntelliJ IDEA, Eclipse, VS Code, JIRA, Jenkins, Maven, Android Studio, Linux CLI, Postman, Docker</p>
+                </div>
+                <div class="skill-category">
+                    <h4>Methodologies</h4>
+                    <p>Agile/Scrum, Test-Driven Development (TDD), Software Development Lifecycle (SDLC), Behavior-Driven Development (BDD), CI/CD Pipelines, DevOps Practices</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <h2>PROFESSIONAL EXPERIENCE</h2>
+            <div class="experience-item">
+                <div class="job-header">
+                    <div>
+                        <span class="job-title">Software Development Engineer Intern</span> | 
+                        <span class="company">INDPRO</span>
+                    </div>
+                    <span class="date">July-Sept 2025</span>
+                </div>
+                <div class="location">Bangalore</div>
+                <ul>
+                    <li>Developed and tested enterprise-grade applications using Java, Spring Boot, and Android with comprehensive quality assurance</li>
+                    <li>Implemented automated test suites using JUnit and TestNG, achieving 85% code coverage and reducing manual testing time by 60%</li>
+                    <li>Designed and executed test plans, test cases, and test scripts for functional, integration, and regression testing</li>
+                    <li>Performed API testing using Postman and automated REST API validation, identifying and documenting 50+ critical bugs</li>
+                    <li>Collaborated in agile development teams participating in sprint planning, daily standups, code reviews, and retrospectives</li>
+                    <li>Built RESTful APIs with comprehensive error handling and input validation, reducing client onboarding time by 65%</li>
+                    <li>Created detailed technical documentation, test reports, and bug tracking using JIRA for defect management</li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="section">
+            <h2>KEY PROJECTS & APPLICATIONS</h2>
+            
+            <div class="project-item">
+                <div class="project-header">
+                    <h3>Enterprise Automation Platform</h3>
+                    <span class="date">2025</span>
+                </div>
+                <ul>
+                    <li>Developed and tested Android application with comprehensive test coverage using JUnit and Espresso frameworks</li>
+                    <li>Implemented automated UI testing reducing manual testing effort by 70% and ensuring consistent quality across releases</li>
+                    <li>Built RESTful API layer with unit tests achieving 90% code coverage and zero critical bugs in production</li>
+                    <li>Designed test cases for Room Database validating data persistence, transactions, and SQLite operations</li>
+                    <li>Performed integration testing for Retrofit API calls with mock servers and error scenario validation</li>
+                </ul>
+                <div class="tech-stack">
+                    <strong>Tech Stack:</strong> Kotlin, Java, JUnit, Espresso, Mockito, Android Jetpack, MVVM Architecture, Retrofit, Room Database
+                </div>
+                <div class="links">
+                    <a href="https://github.com/aimenaakifa-ux" target="_blank">🔗 GitHub Repository</a>
+                </div>
+            </div>
+
+            <div class="project-item">
+                <div class="project-header">
+                    <h3>IoT-ML Software Solution</h3>
+                    <span class="date">2024</span>
+                </div>
+                <ul>
+                    <li>Led development and testing of IoT application implementing comprehensive test automation strategy</li>
+                    <li>Created automated test suite using PyTest for data pipeline validation processing 10,000+ sensor readings per hour</li>
+                    <li>Implemented API testing framework validating RESTful endpoints with 95% test coverage and automated regression tests</li>
+                    <li>Performed load testing and performance validation ensuring system stability under high-traffic conditions</li>
+                    <li>Designed test cases for machine learning integration validating model predictions and data accuracy</li>
+                    <li>🏆 3rd Place - EcoEquity Hackathon 2024 (200+ teams) | Led technical team ensuring quality deliverables</li>
+                </ul>
+                <div class="tech-stack">
+                    <strong>Tech Stack:</strong> Python, PyTest, Selenium, TensorFlow, REST APIs, MySQL, Unit Testing, Integration Testing
+                </div>
+                <div class="links">
+                    <a href="#" target="_blank">🏆 Certificate</a>
+                    <a href="https://github.com/aimenaakifa-ux" target="_blank">🔗 GitHub</a>
+                </div>
+            </div>
+
+            <div class="project-item">
+                <div class="project-header">
+                    <h3>Security Web Application</h3>
+                    <span class="date">2025</span>
+                </div>
+                <ul>
+                    <li>Developed and tested cybersecurity platform with Spring Boot implementing comprehensive QA processes</li>
+                    <li>Created automated test suite using JUnit and Mockito for Spring Security authentication with JWT tokens</li>
+                    <li>Implemented API testing with Postman collections validating authentication, authorization, and security endpoints</li>
+                    <li>Performed security testing and penetration testing identifying and resolving 30+ security vulnerabilities</li>
+                    <li>Executed integration tests for database operations ensuring data integrity and transaction management</li>
+                    <li>🏆 3rd Place - Quantum Breach 2025 (500+ participants) | Delivered production-ready, fully tested application</li>
+                </ul>
+                <div class="tech-stack">
+                    <strong>Tech Stack:</strong> Java, Spring Boot, JUnit, Mockito, Spring Security, MySQL, REST APIs, Test-Driven Development
+                </div>
+                <div class="links">
+                    <a href="#" target="_blank">🏆 Certificate</a>
+                    <a href="https://github.com/aimenaakifa-ux" target="_blank">🔗 GitHub</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <h2>EDUCATION</h2>
+            <div class="education-item">
+                <div class="job-header">
+                    <div>
+                        <span class="job-title">B.E. Computer Science</span> | 
+                        <span class="company">DSATM</span>
+                    </div>
+                    <span class="date">2022-2026</span>
+                </div>
+                <div class="location">Bangalore</div>
+                <p><strong>CGPA: 8.4/10</strong> | 7th Semester | Top 15% (Rank 24/160)</p>
+                <p><strong>Relevant Coursework:</strong> Software Testing & Quality Assurance, Software Engineering, Data Structures & Algorithms, Database Management Systems, Object-Oriented Programming, Web Technologies, Computer Networks, Operating Systems</p>
+            </div>
+            <div class="education-item">
+                <div class="job-header">
+                    <div>
+                        <span class="job-title">Pre-University</span> | 
+                        <span class="company">Narayana PU</span>
+                    </div>
+                    <span class="date">2020-2022</span>
+                </div>
+                <p><strong>84%</strong> | Science (PCM) | Strong foundation in Mathematics & Computer Science</p>
+            </div>
+        </section>
+
+        <section class="section">
+            <h2>PROFESSIONAL CERTIFICATIONS</h2>
+            <div class="certifications">
+                <div class="cert-item">📄 IEEE Research Paper Publication - <a href="#" target="_blank">View</a></div>
+                <div class="cert-item">🎓 Advanced Python Programming - Infosys - <a href="#" target="_blank">View</a></div>
+                <div class="cert-item">🎯 Agile Software Development - Infosys - <a href="#" target="_blank">View</a></div>
+                <div class="cert-item">💻 Software Engineering - <a href="#" target="_blank">View</a></div>
+                <div class="cert-item">🧠 Machine Learning with Python - <a href="#" target="_blank">View</a></div>
+                <div class="cert-item">🔐 Cybersecurity Fundamentals - NIELIT - <a href="#" target="_blank">View</a></div>
+                <div class="cert-item">☁️ Oracle Cloud Infrastructure AI - <a href="#" target="_blank">View</a></div>
+                <div class="cert-item">⛓️ Blockchain Development - <a href="#" target="_blank">View</a></div>
+                <div class="cert-item">🌐 Cisco Networking - <a href="#" target="_blank">View</a></div>
+                <div class="cert-item">💬 Professional Communication Skills - <a href="#" target="_blank">View</a></div>
+                <div class="cert-item">🎯 Innovation & Leadership - <a href="#" target="_blank">View</a></div>
+                <div class="cert-item">🔒 Introduction to Cryptography - <a href="#" target="_blank">View</a></div>
+            </div>
+        </section>
+
+        <section class="section">
+            <h2>ACHIEVEMENTS & RECOGNITION</h2>
+            <div class="achievements">
+                <div class="achievement-item">🏆 EcoEquity Hackathon 2024 - 3rd Place | Led technical team with quality focus</div>
+                <div class="achievement-item">🏆 Quantum Breach 2025 - 3rd Place | 500+ participants nationwide</div>
+                <div class="achievement-item">🏆 Phase Shift 2023 Codethon - Finalist | Competed in coding competition</div>
+                <div class="achievement-item">🎓 Academic Excellence - Top 15% class ranking, CGPA 8.4/10</div>
+                <div class="achievement-item">🚀 Open Source Contributor - 15+ public repositories with tested, quality code</div>
+                <div class="achievement-item">🧠 Technical Mentor - Mentored 10+ junior developers in software testing practices</div>
+                <div class="achievement-item">🎯 Workshop Organizer - Conducted testing & development workshops for 100+ students</div>
+                <div class="achievement-item">👥 Team Leadership - Led development and QA teams in multiple successful hackathons</div>
+            </div>
+        </section>
+
+        <section class="section">
+            <h2>GITHUB PROFILE</h2>
+            <p>Active contributor with 15+ repositories showcasing tested, production-ready code | <a href="https://github.com/aimenaakifa-ux" target="_blank">View Portfolio</a></p>
+        </section>
+    </div>
+</body>
+</html>
